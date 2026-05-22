@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richfield Connect - Profile</title>
+    <link rel="stylesheet" href="CSS/profile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div>
+        <h1>Richfield Connect</h1>
+        <h3>Student Academic Network</h3>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="feed.html">Feed</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+</header>
+
+<div class="profile-container">
+
+    <!-- Top profile card -->
+    <div class="main-profile-card">
+
+        <div class="banner"></div>
+
+        <div class="profile-content">
+
+            <!-- Avatar with upload option -->
+            <div class="avatar-wrapper">
+                <div class="avatar" id="avatarCircle">
+                    <img id="profilePicPreview" src="" alt="" style="display:none;">
+                    <i class="fa-solid fa-user" id="avatarIcon"></i>
+                </div>
+                <label for="profilePicInput" class="upload-label">
+                    <i class="fa-solid fa-camera"></i>
+                </label>
+                <input type="file" id="profilePicInput" accept="image/*" style="display:none;">
+            </div>
+
+            <div class="profile-text">
+                <h2 id="profileName">Student Name</h2>
+                <span class="student-badge">Student</span>
+                <p id="profileBio">Short bio will appear here.</p>
+            </div>
+
+            <button class="edit-btn">
+                <i class="fa-solid fa-pen"></i> Edit Profile
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Details and interests side by side -->
+    <div class="middle-row">
+
+        <div class="details-card">
+            <h3><i class="fa-solid fa-address-card"></i> My Details</h3>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-id-card"></i>
+                <div>
+                    <p>Student Number</p>
+                    <h4 id="profileStudent">000000</h4>
+                </div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-building-columns"></i>
+                <div>
+                    <p>Campus</p>
+                    <h4 id="profileCampus">Campus</h4>
+                </div>
+            </div>
+
+            <div class="detail-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <p>Email</p>
+                    <h4 id="profileEmail">email@example.com</h4>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="interest-card">
+            <h3><i class="fa-regular fa-star"></i> Academic Interests</h3>
+            <div id="profileInterests">Interests will appear here.</div>
+        </div>
+
+    </div>
+
+    <!-- Action card -->
+    <div class="action-card">
+        <h3><i class="fa-solid fa-gear"></i> Profile Actions</h3>
+        <div class="action-buttons">
+            <button id="toggleDetails">
+                <i class="fa-solid fa-eye"></i> Show / Hide Details
+            </button>
+            <a href="feed.html">
+                <button>
+                    <i class="fa-solid fa-newspaper"></i> Go to Feed
+                </button>
+            </a>
+        </div>
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="Js/profile.js"></script>
+
+</body>
+</html>

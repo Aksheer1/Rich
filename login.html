@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richfield Connect - Login</title>
+
+    <link rel="stylesheet" href="CSS/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div>
+        <h1>Richfield Connect</h1>
+        <h3>Student Academic Network</h3>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="feed.html">Feed</a>
+            <a href="signup.html">Sign Up</a>
+        </nav>
+    </header><br>
+
+    <div class="welcome">
+        <h2 style="color:  #1e4fa3;">Welcome Back!</h2>
+        <p>We're glad to have you back.</p>
+    </div>
+
+    <div class="connect">
+        <p>Login into your account to continue connecting,<br>collaborating,and growing with your academic community.</p>
+    </div>
+
+    <img src="Assets/laptop.png" alt="laptop">
+
+    <div class="content">
+    <div class="profile">
+        <i class="fa-solid fa-clock-rotate-left"></i>
+        <h4>Pick Up Where You Left Off</h4>
+        <p>Access your profile,posts, and conversations right where you left them</p>
+    </div>
+
+    <div class="engage">
+        <i class="fa-solid fa-users"></i>
+        <h4>Stat Connected</h4>
+        <p>Engage with peers,join discussions, and collaborate on academic ideas</p>
+    </div>
+
+    <div class="update">
+        <i class="fa-regular fa-bell"></i>
+        <h4>Never Miss an Uppdate</h4>
+        <p>Get the latest post and announcements from your network</p>
+    </div>
+    </div>
+
+    <div class="form">
+        <div class="main-icon">
+        <i class="fa-solid fa-lock"></i>
+    </div>
+
+        <form action="" id="loginForm">
+
+            <center><h3>Login into your account</h3>
+            <p>Access your Richfield Connect Account</p></center>
+
+        <div class="input-box">
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+            <small class="error" id="emailError"></small>
+            <i class="fa-regular fa-envelope"></i>
+        </div>
+
+        <div class="input-box" id="password-box">
+            <label for="password">Password</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter your password">
+            <small class="error" id="passwordError"></small>
+            <i class="fa-regular fa-eye" id="eyeIcon"></i>
+            <p class="forgot"><a href="#" onclick="forgotPassword()">Forgot Password?</a></p>
+        </div>
+
+        <small class="error" id="loginError"></small>
+
+        <button type="submit">Login</button>
+
+        <div class="divider">
+            <hr>
+                <span>or</span>
+            <hr>
+        </div>
+
+        <div class="google-login"><a href="#"><i class="fa-brands fa-google"></i>Continue with Google</a></div>
+
+        <p class="signup-text">Don't have an account?<a href="signup.html">Sign Up</a></p>
+        </form>
+
+    </div>
+
+    <script src="Js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Richfield Connect - Sign Up</title>
+  <link rel="stylesheet" href="CSS/signup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Richfield Connect</h1>
+      <h3>Student Academic Network</h3>
+    </div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="feed.html">Feed</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header><br>
+
+  <div id="build">
+    <h2 id="main">Join Richfield Connect</h2><br>
+    <div class="container"><p>Build your academic profile connect with peers and be part of a professional student community</p><br></div>
+    <div class="profile">
+      <i data-lucide="user"></i>
+      <h4>Create your student profile</h4>
+      <p>Show who you are and what you study</p>
+    </div>
+    <div class="interests">
+      <i data-lucide="book-open"></i>
+      <h4>Share academic interests</h4>
+      <p>Connect based on your interests and goals</p>
+    </div>
+    <div class="connect">
+      <i data-lucide="users"></i>
+      <h4>Connect with fellow students</h4>
+      <p>Grow your network and collaborate</p>
+    </div>
+  </div>
+
+  <div class="form">
+    <div class="left">
+      <form action="" id="signupForm">
+        <br><h3>Create Your Account</h3>
+        <p>Enter your details to join Richfield Connect</p><br>
+
+        <div>
+          <label for="fullName">Full Name</label><br>
+          <input type="text" id="fullName"><br>
+          <small class="error" id="fullNameError"></small>
+        </div>
+
+        <div>
+          <label for="studentNumber">Student Number</label><br>
+          <input type="number" id="studentNumber" name="studentNumber"><br>
+          <small class="error" id="studentNumberError"></small>
+        </div>
+
+        <div>
+          <label for="campus">Campus</label><br>
+          <select id="campus" name="campus">
+            <option value=""></option>
+            <option value="contact">Contact Learning</option>
+            <option value="distance">Distance Learning</option>
+          </select>
+          <small class="error" id="campusError"></small>
+        </div>
+
+        <div>
+          <label for="email">Email Address</label><br>
+          <input type="email" id="email" name="email">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div>
+          <label for="password">Password</label><br>
+          <input type="password" id="password" name="password"><br>
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <div>
+          <label for="conpassword">Confirm Password</label><br>
+          <input type="password" id="conpassword" name="conpassword"><br>
+          <small class="error" id="conpasswordError"></small>
+        </div>
+
+        <div>
+          <label for="bio">Short Bio</label><br>
+          <textarea name="bio" id="bio"></textarea><br>
+          <small class="error" id="bioError"></small>
+        </div>
+
+        <div>
+          <label for="interest">Interests</label><br>
+          <textarea name="interest" id="interest"></textarea><br>
+          <small class="error" id="interestError"></small>
+        </div>
+
+        <button type="submit">Create Account</button>
+        <p>Already have an account?<a href="login.html" class="login">Login</a></p>
+      </form>
+    </div>
+
+    <div class="right">
+      <h3>Live Profile Preview</h3>
+      <div class="preview-card">
+        <div class="preview-top">
+          <div class="avatar">
+            <i class="fa-solid fa-user"></i>
+          </div>
+          <div>
+            <h2 id="previewName">Your Name</h2>
+            <p id="previewStudent">Student Number</p>
+          </div>
+        </div>
+        <p id="previewEmail">Email Address</p>
+        <p id="previewCampus">Campus</p>
+        <div class="interest-box">
+          <h4>Interests</h4>
+          <p id="previewBio">Short Bio</p>
+          <p id="previewInterest">Tell us a little about yourself.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>lucide.createIcons()</script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="Js/sign_up.js"></script>
+
+</body>
+</html>

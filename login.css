@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+   
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #eef3fb, #dfe7f3);
+    padding-bottom: 40px;
+}
+
+header{
+    height: 100px; /* fixed height */
+    display: flex;
+    justify-content: space-between; /* left & right */
+    align-items: center; /* vertical center */
+    background: linear-gradient(to right, #1e4fa3, #2f6fd6);
+    color: white;
+    padding: 0 40px; /* space left & right */
+}
+
+
+nav{
+    display: flex;
+    gap: 20px;
+
+   
+}
+
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    
+}
+
+.welcome{
+    padding-left: 60px;
+    line-height: 30px;
+    padding-bottom: 10px;
+    position: relative;
+    top: 50px;
+}
+
+.connect{
+    padding-left: 60px;
+    line-height: 30px;
+    position: relative;
+    top: 50px;
+}
+
+img{
+    padding-left: 45px;
+    width: 30%;
+    height: 12%;
+    padding-bottom: 15px;
+    border-radius: 8px;
+    position: relative;
+    top: 70px;
+}
+
+.profile,
+.engage,
+.update{
+    width: 300px;
+    height: 70px;
+    line-height: 1.5;
+    background-color: #f8fafc;
+    padding-left: 70px;
+    padding-top: 15px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    position: relative;
+}
+
+.profile p,
+.engage p,
+.update p{
+    color: #6B7280;
+    font-size: 14px;
+    margin-bottom: 25px;
+
+}
+
+.profile i,
+.engage i,
+.update i{
+    position: absolute;
+    left: 25px;
+    top: 35px;
+    font-size: 22px;
+    color: #1e4fa3;
+}
+
+.content{
+    padding-left: 60px;
+    padding-top: 80px;
+}
+
+.form{
+    width: 28%;
+    min-height: 500px;
+    margin-left: 43%;
+    margin-top: -700px;
+    background-color: #F5F7FB;
+    border-radius: 18px;
+    padding: 40px;
+}
+
+.form h3{
+    font-size: 25px;
+    color: #16366f;
+    margin-bottom: 10px;
+}
+
+input{
+    width: 100%;
+    padding: 12px;
+    padding-right: 45px;
+    border-radius: 10px;
+    border: 1px solid #D1D5DB;
+    box-sizing: border-box;
+}
+
+
+.form p{
+    color: #6B7280;
+    margin-bottom: 30px;
+}
+
+.input-box{
+    position: relative;
+    margin-bottom: 20px;
+}
+
+label{ 
+    line-height: 30px; 
+    font-weight: 700; 
+}
+
+#password-box{
+    margin-top: 0px;
+}
+
+.input-box i{
+    position: absolute;
+    right: 15px;
+    top: 40px;
+    color: #7b8190;
+    font-size: 18px;
+}
+
+.main-icon{
+    width: 60px;
+    height: 60px;
+    background-color: #e8f0ff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.main-icon i{
+    font-size: 40px;
+    color: #1e4fa3;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #1e4fa3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover{
+    background-color: #16366f;
+}
+
+.forgot{
+    text-align: right;
+    margin-top: 15px;
+}
+
+.forgot a{
+    text-decoration: none;
+    color: #1e4fa3;
+    font-size: 14px;
+}
+
+.signup-text{
+    text-align: center;
+    margin-top: 25px;
+    color: #6B7280;
+    font-size: 12;
+}
+
+.signup-text a{
+    color: #1e4fa3;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.google-login{
+    margin-top: 20px;
+}
+
+.google-login a{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: black;
+    background-color: white;
+    box-sizing: border-box;
+}
+
+.google-login a:hover{
+    background-color: #f3f4f6;
+}
+
+.google-login i{
+    color: red;
+    font-size: 18px;
+}
+
+.divider{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.divider hr{
+    flex: 1;
+    border: none;
+    height: 1px;
+    background-color: #D1D5DB;
+}
+
+.divider span{
+    color: #6B7280;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 900px) {
+
+    header {
+        height: auto;
+        flex-direction: column;
+        padding: 20px;
+        text-align: center;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .welcome {
+        position: static;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .connect {
+        position: static;
+        padding: 20px;
+        text-align: center;
+    }
+
+    img {
+        display: none;
+    }
+
+    .content {
+        display: none;
+    }
+
+    .profile,
+    .engage,
+    .update {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form {
+        width: 90%;
+        margin: 30px auto;
+        margin-top: 30px;
+        padding: 25px;
+        box-sizing: border-box;
+    }
+
+}

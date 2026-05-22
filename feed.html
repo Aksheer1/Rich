@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richfield Connect - Feed</title>
+    <link rel="stylesheet" href="CSS/feed.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <div>
+        <h1>Richfield Connect</h1>
+        <h3>Student Academic Network</h3>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="feed.html">Feed</a>
+        <a href="profile.html">Profile</a>
+        <a href="login.html">Login</a>
+    </nav>
+</header>
+
+<div class="feed-wrapper">
+
+    <div class="left-panel">
+
+        <div class="user-card">
+            <div class="avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <h3 id="sidebarName">Student Name</h3>
+            <p id="sidebarCampus">Campus</p>
+            <a href="profile.html">View Profile</a>
+        </div>
+
+        <div class="quick-links">
+            <h4>Quick Links</h4>
+            <a href="profile.html"><i class="fa-solid fa-user"></i> My Profile</a>
+            <a href="feed.html"><i class="fa-solid fa-newspaper"></i> Feed</a>
+            <a href="login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a>
+        </div>
+
+    </div>
+
+    <div class="main-feed">
+
+        <div class="create-post">
+            <h3>Create Post</h3>
+            <div class="post-input-area">
+                <div class="avatar small">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+                <textarea id="postContent" placeholder="Share something with your peers..."></textarea>
+            </div>
+            <small class="error" id="postError"></small>
+            <div class="post-actions">
+                <button id="postBtn"><i class="fa-solid fa-paper-plane"></i> Post</button>
+            </div>
+        </div>
+
+        <div id="feedPosts">
+        </div>
+
+    </div>
+
+    <div class="right-panel">
+
+        <div class="stats-card">
+            <h4>Your Stats</h4>
+            <div class="stat">
+                <p>Posts</p>
+                <h3 id="postCount">0</h3>
+            </div>
+        </div>
+
+        <div class="about-card">
+            <h4>About Richfield Connect</h4>
+            <p>A platform for students to connect, share knowledge and grow academically.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="Js/feed.js"></script>
+
+</body>
+</html>
